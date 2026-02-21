@@ -1,0 +1,7 @@
+# React
+CoreX/node_modules
+CoreX/build
+
+# Laravel
+corex-api/vendor
+corex-api/.env
